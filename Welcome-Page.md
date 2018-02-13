@@ -1,0 +1,1 @@
+This wiki is for those interested in the hello-world project, which itself is simply for experimenting with GitHub features.
